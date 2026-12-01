@@ -117,7 +117,7 @@ jobs:
         # or replacement to a third-party action.
         if: ${{ !inputs.macos-combine-only }}
         continue-on-error: true
-        uses: hendrikmuhs/ccache-action@v1.2.24
+        uses: hendrikmuhs/ccache-action@v1.2.26
         with:
           key: ${{ env.CCACHE_LEG }}
           max-size: 3G
